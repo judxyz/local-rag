@@ -1,0 +1,3 @@
+### local-rag
+
+Install Ollama
